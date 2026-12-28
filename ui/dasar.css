@@ -1,0 +1,34 @@
+@font-face { font-family: Silkscreen; src: url(../assets/fonts/silkscreen.woff2); }
+@font-face { font-family: Jakarta; src: url(../assets/fonts/jakarta.woff2); font-weight: 200 800; }
+:root {
+  --garis: #2b1a1f;
+  --teks: #2b1a1f;
+  --redup: #66595d;
+  --kertas: #ffffff;
+  --lapis: #edf3f1;
+  --sungai: #2f6f73;
+  --sungai-tua: #235558;
+  --bulu: #b5502c;
+  --px: 3px;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: transparent; overflow: hidden; user-select: none; }
+body { font: 400 13.5px/1.55 Jakarta, 'Segoe UI', sans-serif; color: var(--teks); }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.kotak {
+  background: var(--kertas);
+  border: var(--px) solid var(--garis);
+  clip-path: polygon(
+    0 calc(var(--px) * 2), var(--px) calc(var(--px) * 2), var(--px) var(--px), calc(var(--px) * 2) var(--px), calc(var(--px) * 2) 0,
+    calc(100% - var(--px) * 2) 0, calc(100% - var(--px) * 2) var(--px), calc(100% - var(--px)) var(--px), calc(100% - var(--px)) calc(var(--px) * 2), 100% calc(var(--px) * 2),
+    100% calc(100% - var(--px) * 2), calc(100% - var(--px)) calc(100% - var(--px) * 2), calc(100% - var(--px)) calc(100% - var(--px)), calc(100% - var(--px) * 2) calc(100% - var(--px)), calc(100% - var(--px) * 2) 100%,
+    calc(var(--px) * 2) 100%, calc(var(--px) * 2) calc(100% - var(--px)), var(--px) calc(100% - var(--px)), var(--px) calc(100% - var(--px) * 2), 0 calc(100% - var(--px) * 2)
+  );
+  position: relative;
+}
+.kotak::before, .kotak::after { content: ''; position: absolute; width: var(--px); height: var(--px); background: var(--garis); z-index: 2; pointer-events: none; }
+.kotak::before { left: 0; top: 0; }
+.kotak::after { right: 0; top: 0; }
+.sudut { position: absolute; width: var(--px); height: var(--px); background: var(--garis); bottom: 0; z-index: 2; pointer-events: none; }
+.sudut.kiri { left: 0; }
+.sudut.kanan { right: 0; }

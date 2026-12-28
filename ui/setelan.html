@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'"><title>Setelan Kahau</title><link rel="stylesheet" href="dasar.css"><link rel="stylesheet" href="setelan.css"></head>
+<body>
+<div class="kotak" id="bingkai">
+  <header><h1 id="judul">Setelan</h1></header>
+  <form id="form">
+    <div class="isi">
+      <div class="baris">
+        <label for="nama">Nama panggilan <span>boleh kosong</span></label>
+        <input id="nama" type="text" maxlength="24" autocomplete="off">
+      </div>
+      <fieldset class="baris">
+        <legend>Ulang tahun <span>boleh kosong</span></legend>
+        <div class="dua">
+          <select id="tanggal" aria-label="Tanggal lahir"></select>
+          <select id="bulan" aria-label="Bulan lahir"></select>
+        </div>
+      </fieldset>
+      <div class="baris">
+        <label for="folder">Folder brief</label>
+        <div class="folder">
+          <input id="folder" type="text" readonly>
+          <button type="button" id="pilih">Pilih</button>
+        </div>
+        <label class="centang" id="barisContoh"><input type="checkbox" id="contoh"> Isi dengan brief contoh</label>
+      </div>
+      <fieldset class="baris">
+        <legend>Hari pakai sasirangan</legend>
+        <div class="hari" id="hari"></div>
+      </fieldset>
+      <div class="baris">
+        <label class="centang"><input type="checkbox" id="autostart"> Muncul saat laptop nyala</label>
+      </div>
+    </div>
+    <footer>
+      <p id="galat" role="alert"></p>
+      <button type="button" id="batal">Batal</button>
+      <button type="submit" id="simpan">Simpan</button>
+    </footer>
+  </form>
+  <i class="sudut kiri" aria-hidden="true"></i><i class="sudut kanan" aria-hidden="true"></i>
+</div>
+<script src="setelan.js"></script>
+</body>
+</html>

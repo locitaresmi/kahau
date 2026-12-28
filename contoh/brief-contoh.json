@@ -1,0 +1,58 @@
+{
+  "tanggal": "",
+  "ralat": "",
+  "nama_bagian": {
+    "a": "Kenalan dengan bekantan",
+    "b": "Cara mainnya",
+    "c": "Satu lagi"
+  },
+  "bagian_a": [
+    {
+      "judul": "Bekantan cuma hidup liar di Kalimantan",
+      "apa": "Rumahnya di hutan, rawa, dan hutan pantai. Dia jago berenang dan makannya buah, biji, sama banyak banget daun.",
+      "konteks": "Hidung besarnya cuma dimiliki yang jantan. Sayangnya, IUCN sudah memasukkan bekantan ke daftar satwa terancam punah.",
+      "reaksi": "Dia juga fauna identitas Kalimantan Selatan.",
+      "url": "https://id.wikipedia.org/wiki/Bekantan"
+    },
+    {
+      "judul": "Perahu yang dia naiki namanya jukung",
+      "apa": "Orang Kalimantan menyebut perahu kayu kecil mereka jukung. Dipakainya sehari-hari, termasuk buat belanja ke pasar terapung.",
+      "konteks": "Mau lihat dia mendayung? Klik kanan, terus pilih Ajak main.",
+      "reaksi": "",
+      "url": "https://id.wikipedia.org/wiki/Jukung"
+    }
+  ],
+  "pasar": {
+    "teks": "",
+    "url": ""
+  },
+  "bagian_b": [
+    {
+      "judul": "Coba elus kepalanya",
+      "apa": "Gerakkan kursor bolak-balik di atas kepalanya, nggak usah diklik. Dia bakal merem keenakan.",
+      "penting": "Dia juga bisa diseret ke mana aja. Begitu dilepas, dia jatuh dan duduk lagi di atas taskbar.",
+      "url": ""
+    },
+    {
+      "judul": "Baca sampai habis, dia dapat daun",
+      "apa": "Tiap brief terbaru yang kamu baca sampai bawah, dia dapat satu daun rambai. Lima daun jadi satu buah.",
+      "penting": "Kalau bolos sehari juga nggak apa-apa, daunnya nggak berkurang.",
+      "url": ""
+    },
+    {
+      "judul": "Menunya ada di klik kanan",
+      "apa": "Di situ kamu bisa ganti kostum, ganti ukuran, ngajak dia main, dan buka setelan.",
+      "penting": "Brief ini cuma contoh. Kalau mau diganti, simpan brief.json buatanmu di folder yang kamu pilih tadi.",
+      "url": ""
+    }
+  ],
+  "bagian_c": [
+    {
+      "topik": "Sasirangan",
+      "kenapa": "Kain khas Kalimantan Selatan. Dijahit jelujur, dicelup warna, terus jahitannya dilepas sampai motifnya kelihatan. Bekantanmu juga punya bajunya.",
+      "terhubung": "",
+      "url": "https://id.wikipedia.org/wiki/Sasirangan"
+    }
+  ],
+  "catatan": ""
+}

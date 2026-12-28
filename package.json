@@ -1,0 +1,20 @@
+{
+  "name": "kahau",
+  "productName": "Kahau",
+  "version": "1.0.0",
+  "description": "Bekantan kecil di taskbar yang tiap pagi nyodorin berita",
+  "main": "main.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . Kahau --platform=win32 --arch=x64 --out=rilis --overwrite --icon=assets/icon.ico --no-asar --ignore=\"^/(rilis|gambar|tools|prompt)($|/)\""
+  },
+  "dependencies": {
+    "koffi": "3.5.1"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.8.2"
+  }
+}

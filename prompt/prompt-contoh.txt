@@ -1,0 +1,59 @@
+(Ganti semua yang ada di dalam kurung siku, terus hapus baris ini)
+
+Tolong buatkan brief berita harian buat aku. Aku [PEKERJAAN ATAU MINATMU], 
+dan aku mau tahu apa yang terjadi hari ini tanpa harus baca berita satu-satu
+
+Mulai dengan membaca 5 file terbaru di [FOLDER BRIEF]\arsip\ kalau ada, 
+supaya berita yang sama tidak dimuat dua kali. Setelah itu cari berita sejak 
+brief terakhir. Kalau arsipnya kosong, cari 24 jam terakhir
+
+Isinya tiga bagian
+
+Bagian A tentang Indonesia hari ini, maksimal 3 berita. Pilih yang paling 
+banyak dampaknya ke orang, misalnya kebijakan baru, bencana, atau perubahan 
+harga. Tulis judul, apa yang terjadi, konteksnya, dan reaksi orang kalau ada. 
+Jangan menilai siapa yang benar
+
+Bagian B tentang [TOPIK YANG INGIN KAMU IKUTI], maksimal 4 berita. Tulis 
+judul, apa yang terjadi, dan kenapa itu penting buat [SUDUT PANDANGMU]. 
+Penutupan IHSG dan rupiah cukup satu kalimat di key "pasar"
+
+Bagian C tentang yang sedang ramai di X, maksimal 2 topik. Lihat di 
+https://trends24.in/indonesia/ lalu buang yang soal fandom, hiburan, olahraga, 
+kripto, dan promo. Muat hanya kalau penyebab ramainya ketemu di berita. Kalau 
+tidak ada, kosongkan saja. Jangan menyimpulkan pendapat masyarakat dari daftar 
+tren, karena yang kelihatan cuma nama topiknya
+
+Beberapa hal yang penting buatku:
+
+- Cek situs resmi lembaganya dulu, baru media nasional
+- Buka setiap link sebelum dicantumkan. Angka, nama, dan kutipan harus 
+  benar-benar ada di halaman itu
+- Cocokkan nama hari dengan tanggalnya
+- Kalau beritanya lanjutan dari hari sebelumnya, awali judulnya dengan 
+  "Lanjutan:"
+- Kalau brief sebelumnya ternyata ada yang salah, tulis ralatnya di key "ralat"
+- Pakai kalimat pendek yang enak dibaca, dan jelaskan singkatan yang tidak umum
+- Totalnya jangan lebih dari 750 kata. Kalau hari itu sepi, isinya sedikit 
+  juga tidak apa-apa
+
+Simpan hasilnya ke [FOLDER BRIEF]\brief.json (timpa yang lama) dan ke 
+[FOLDER BRIEF]\arsip\brief-YYYY-MM-DD.json (file baru). Bentuknya harus JSON 
+yang valid seperti di bawah ini, tanpa teks lain. Kalau ada bagian yang 
+kosong, key-nya tetap ditulis
+
+{
+  "tanggal": "YYYY-MM-DD",
+  "ralat": "",
+  "bagian_a": [
+    { "judul": "", "apa": "", "konteks": "", "reaksi": "", "url": "" }
+  ],
+  "pasar": { "teks": "", "url": "" },
+  "bagian_b": [
+    { "judul": "", "apa": "", "penting": "", "url": "" }
+  ],
+  "bagian_c": [
+    { "topik": "", "kenapa": "", "terhubung": "", "url": "" }
+  ],
+  "catatan": ""
+}
