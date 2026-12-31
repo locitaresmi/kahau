@@ -139,7 +139,7 @@ app.saat('mode', (m) => { mode = GERAK[m.mode] ? m.mode : 'idle'; arah = m.arah;
 app.saat('ukuran', (n) => { ukuran = n; pasUkuran(); });
 app.saat('kostum', (k) => { kostum = lemari[k] ? k : 'polos'; lukis(); });
 app.saat('daun', (n) => { daun = n; lukis(); });
-const AKSESORI = ['ultah', 'mahkota', 'syal-putih', 'syal-merah', 'syal-biru'];
+const AKSESORI = ['ultah', 'mahkota', 'syal-putih', 'syal-merah', 'syal-biru', 'akhir-tahun', 'tahun-baru', 'valentine', 'perempuan', 'bumi', 'halloween', 'monyet', 'merdeka'];
 for (const k of ['polos', 'sasirangan', ...AKSESORI, ...AKSESORI.map((a) => `${a}-sasirangan`)]) {
   lemari[k] = new Image();
   lemari[k].onload = lukis;

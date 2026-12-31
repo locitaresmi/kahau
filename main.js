@@ -494,7 +494,7 @@ function menu() {
     { label: setelan.daun ? `Punya ${setelan.daun} daun rambai` : 'Belum punya daun rambai', enabled: false },
     { type: 'separator' },
     { label: 'Ajak main', submenu: [{ label: 'Jalan-jalan', click: () => pergi('walk') }, { label: 'Naik jukung', click: () => pergi('jukung') }] },
-    { label: 'Kostum', submenu: [kostum('Otomatis sesuai hari', 'otomatis'), kostum('Tanpa kostum', 'polos'), kostum('Sasirangan', 'sasirangan'), kostum('Topi ulang tahun', 'ultah'), kostum('Mahkota', 'mahkota'), kostum('Syal putih', 'syal-putih'), kostum('Syal merah', 'syal-merah'), kostum('Syal biru', 'syal-biru')] },
+    { label: 'Kostum', submenu: [kostum('Otomatis sesuai hari', 'otomatis'), kostum('Tanpa kostum', 'polos'), kostum('Sasirangan', 'sasirangan'), kostum('Topi ulang tahun', 'ultah'), kostum('Mahkota', 'mahkota'), kostum('Syal putih', 'syal-putih'), kostum('Syal merah', 'syal-merah'), kostum('Syal biru', 'syal-biru'), kostum('Topi akhir tahun', 'akhir-tahun'), kostum('Bando tahun baru', 'tahun-baru'), kostum('Hati Valentine', 'valentine'), kostum('Pita Hari Perempuan', 'perempuan'), kostum('Tunas Hari Bumi', 'bumi'), kostum('Ikat kepala merah putih', 'merdeka'), kostum('Labu Halloween', 'halloween'), kostum('Pisang Hari Monyet', 'monyet')] },
     { label: 'Ukuran', submenu: [ukuran('Kecil', 2), ukuran('Sedang', 3), ukuran('Besar', 4)] },
     { label: 'Boleh jalan-jalan', type: 'checkbox', checked: setelan.jalan, click: (i) => { setelan.jalan = i.checked; simpanSetelan(); } },
     { label: 'Ngumpet saat layar penuh', type: 'checkbox', checked: setelan.ngumpet, click: (i) => { setelan.ngumpet = i.checked; simpanSetelan(); } },

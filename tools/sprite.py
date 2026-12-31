@@ -1,6 +1,6 @@
 from PIL import Image
 P={'k':'#2b1a1f','r':'#b5502c','d':'#8a3726','p':'#eba97f','n':'#dd8a63','m':'#9c4b3a','o':'#f6c39c','c':'#f3dfbd','g':'#a99a95','h':'#7d6f70','w':'#fbf5e6','t':'#9b8b84','a':'#2f6f73',
-'u':'#6d3f8c','U':'#563070','y':'#f0b93a','b':'#e57f73','l':'#6fa04a','L':'#4d7a35','j':'#8c5a35','J':'#6b4128','i':'#d8ad6a','I':'#b98a4a','v':'#7fb9bd','V':'#d3e8e6','e':'#d9463c','E':'#a8322c','B':'#4a78bd','D':'#345a94','W':'#d9d2c4','Y':'#c98f22'}
+'u':'#6d3f8c','U':'#563070','y':'#f0b93a','b':'#e57f73','l':'#6fa04a','L':'#4d7a35','j':'#8c5a35','J':'#6b4128','i':'#d8ad6a','I':'#b98a4a','v':'#7fb9bd','V':'#d3e8e6','e':'#d9463c','E':'#a8322c','B':'#4a78bd','D':'#345a94','W':'#d9d2c4','Y':'#c98f22','N':'#3d3654','M':'#5d5480','q':'#ea8a33','Q':'#c4651d'}
 RGB={k:tuple(int(v[i:i+2],16) for i in(1,3,5))+(255,) for k,v in P.items()}
 W,H,OX,OY=44,40,6,8
 HEAD=[
@@ -66,6 +66,88 @@ MAHKOTA=(-5,[
 "..kYYYYYYYYYYk..",
 "..kkkkkkkkkkkk..",
 ])
+AKHIRTAHUN=(-7,[
+".....kkkkkk.....",
+"....kNMNNNNk....",
+"....kNMNNNNk....",
+"....kNMNNNNk....",
+"....kyyyyyyk....",
+"....kYYYYYYk....",
+"..kkNNNNNNNNkk..",
+"..kkkkkkkkkkkk..",
+])
+TAHUNBARU=(-10,[
+"...k............k...",
+"..kyk..........kyk..",
+"kkyyykk......kkyyykk",
+"kyyyyyk......kyyyyyk",
+".kyyyk........kyyyk.",
+".kYkYk........kYkYk.",
+".kk.kk........kk.kk.",
+"....k..........k....",
+".....k........k.....",
+"......eyByeyBy......",
+"....kyBeyBeyByek....",
+])
+VALENTINE=(-7,[
+"...kkk....kkk...",
+"..kbeek..keeek..",
+".kbeeeekkeeeeEk.",
+".kbeeeeeeeeeeEk.",
+"..keeeeeeeeeEk..",
+"...keeeeeeeEk...",
+"....kkeeeEkk....",
+"......keEk......",
+])
+PEREMPUAN=(-4,[
+"..kkk......kkk..",
+".kuuukk..kkuuuk.",
+".kuUuuukkuuuUuk.",
+".kuuuUuyyuUuuuk.",
+".kuUuukkkkuuUuk.",
+"..kkkk....kkkk..",
+])
+BUMI=(-7,[
+"..kkkk....kkkk..",
+".kllllk..kllllk.",
+".kllLllkkllLllk.",
+"..kllLLkkLLllk..",
+"...kkkLLLLkkk...",
+"......kLLk......",
+"......kLLk......",
+".....kJJJJk.....",
+])
+HALLOWEEN=(-8,[
+".......kkk......",
+"......kLLk......",
+"...kkkkLLkkkk...",
+"..kqqQqqqqQqqk..",
+".kqqkkqqqqkkqqk.",
+".kqqkkqqqqkkqqk.",
+".kqQqqqqqqqqQqk.",
+".kqQkkqkkqkkQqk.",
+"..kqQqkqqkqQqk..",
+"...kkkkkkkkkk...",
+])
+MONYET=(-6,[
+"............kk..",
+"..kk.......kJk..",
+".kJyk.....kyyk..",
+".kyyyk...kyyYk..",
+"..kyyykkkyyYk...",
+"..kYyyyyyyyYk...",
+"...kYYyyyYYk....",
+"....kkkkkkk.....",
+])
+MERDEKA=(0,[
+"................kkk.",
+"...............keeek",
+"keeeeeeeeeeeeeekeek.",
+"keeeeeeeeeeeeeekkkk.",
+"kwwwwwwwwwwwwwwkwwwk",
+"kWwwwwwwwwwwwWWkkwwk",
+"................kkk.",
+])
 SYAL={'syal-putih':('w','W','y'),'syal-merah':('e','E','y'),'syal-biru':('B','D','w')}
 HATI=[".bb.bb.","beebeeb","beeeeeb",".beeeb.","..beb..","...b..."]
 KOSTUM='polos'
@@ -95,8 +177,8 @@ def kepala(im,x,y,eye='open',topi=None,leher=13):
                 elif eye=='shut': ch='k' if j==7 else 'p'
                 else: ch='k' if j==6 else 'p'
             px(im,x+i,y+j,ch)
-    t={'ultah':ULTAH,'mahkota':MAHKOTA}.get(KOSTUM) or topi
-    if t: tempel(im,t[1],x-(1 if t is TANGGUI else 0),y+t[0])
+    t={'ultah':ULTAH,'mahkota':MAHKOTA,'akhir-tahun':AKHIRTAHUN,'tahun-baru':TAHUNBARU,'valentine':VALENTINE,'perempuan':PEREMPUAN,'bumi':BUMI,'halloween':HALLOWEEN,'monyet':MONYET,'merdeka':MERDEKA}.get(KOSTUM) or topi
+    if t: tempel(im,t[1],x-(1 if t is TANGGUI else 2 if t is TAHUNBARU else 0),y+t[0])
 def rect(im,x,y,w,h,c):
     for j in range(h):
         for i in range(w): px(im,x+i,y+j,c)
@@ -197,7 +279,7 @@ def semua():
  'makan':[makan(6,'senang'),makan(5,'shut',1),makan(4,'senang'),makan(3,'shut',1),makan(2,'senang'),makan(0,'senang',1)],
 }
 N=6; R=len(semua())
-for k in('polos','ultah','mahkota','syal-putih','syal-merah','syal-biru'):
+for k in('polos','ultah','mahkota','syal-putih','syal-merah','syal-biru','akhir-tahun','tahun-baru','valentine','perempuan','bumi','halloween','monyet','merdeka'):
     for BAJU in(False,True):
         KOSTUM=k; rows=semua()
         s=Image.new('RGBA',(W*N,H*R),(0,0,0,0))
